@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:35:08.213777+09:00",
+  "generated_at": "2026-12-04T09:59:26.713040+09:00",
   "lookback_days": 30,
   "topics": {
     "Learned Image Compression": [
@@ -15,7 +15,7 @@
         "paper_url": "https://inria.hal.science/hal-05844160/",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "33 days ago - High-fidelity image reconstruction is central to neural image compression. Existing learned neural codecs commonly rely on multilayer perceptrons (MLPs), which may …",
+        "abstract": "34 days ago - High-fidelity image reconstruction is central to neural image compression. Existing learned neural codecs commonly rely on multilayer perceptrons (MLPs), which may …",
         "source": "Google Scholar",
         "scholar_result_id": "94hO3lAIzNYJ",
         "scholar_position": 16,
@@ -35,285 +35,6 @@
         ]
       },
       {
-        "title": "Approaching the Bit Limit: Lossless Latent Compression with Rate-Verifiable Environments",
-        "authors": [
-          "Yu-Chieh Chao",
-          "Weyl Lu",
-          "Yubei Chen",
-          "Zhi Ding"
-        ],
-        "date": "2026-12-01",
-        "paper_url": "http://arxiv.org/abs/2612.01165v1",
-        "pdf_url": "https://arxiv.org/pdf/2612.01165v1",
-        "code_url": null,
-        "abstract": "Classical compression theory follows a rate-verification paradigm: prove a lower bound on the achievable coding rate, then design codes that approach this bound. Learned image compression has largely advanced through empirical comparison instead, partly because the entropy of natural images is unknown and the distance to the optimal rate cannot be directly measured. This paper proposes a step toward bringing rate verification back into learned compression. We construct a series of simple controlled visual environments whose task-relevant semantic entropy is exactly computable, making it possible to evaluate learned compressors by their distance to a known lower bound. These environments are not intended to match the full complexity of natural images; rather, they provide rate-verifiable testbeds for developing and diagnosing compression methods before transferring them to real-world data. Within this framework, we propose Progressive Lossless Latent Compression (PLLC), a unified latent-space method that compresses latent representations of downstream task models. PLLC first learns a quantized bottleneck that meets reference performance, defined as the downstream performance of the original task model before the compression module is inserted. It then progressively strengthens rate regularization. In controlled classification and segmentation environments, this strategy preserves reference performance at coding rates approaching the known semantic entropy lower bounds. We then apply PLLC to real-world Caltech-101 classification and Cityscapes segmentation, where the exact minimum rates for preserving task performance are unknown. On both benchmarks, PLLC compresses the latent representations while maintaining the original task models' downstream performance.",
-        "source": "arXiv",
-        "arxiv_id": "2612.01165",
-        "doi": null,
-        "comment": "9 pages for main paper, 9 pages for appendix, NeurIPS 2026 template",
-        "journal_ref": "",
-        "categories": [
-          "cs.CV",
-          "cs.IT",
-          "cs.LG"
-        ],
-        "primary_category": "cs.CV",
-        "topics": [
-          "Learned Image Compression"
-        ],
-        "matched_queries": [
-          "(ti:\"learned image compression\" OR abs:\"learned image compression\")"
-        ],
-        "relevance_score": 12,
-        "signals": [],
-        "sources": [
-          "arXiv"
-        ]
-      },
-      {
-        "title": "LIC-Audit: How Comparable Are Reported Gains in Learned Image Compression?",
-        "authors": [
-          "Haisheng Fu",
-          "Jie Liang",
-          "Runyu Yang",
-          "Feng Ding",
-          "Xin Dong",
-          "Zixiao Jin",
-          "Jingning Han"
-        ],
-        "date": "2026-11-17",
-        "paper_url": "http://arxiv.org/abs/2611.23419v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.23419v1",
-        "code_url": null,
-        "abstract": "Learned image compression (LIC) papers often report BD-rate improvements of only a few percent. They are measured against VTM reference software whose version keeps changing: the claims we audit name 7 versions, 5 in 2025 papers alone. But how comparable are these numbers across papers, and what evidence should future papers give for such small gains? We introduce LIC-Audit, an analysis of 353 released rate-distortion curves from 36 repositories, and a controlled re-evaluation of eight public codec releases with 28,193 encode-decode records. We identify three problems. First, different VTM reference runs change BD-rates by up to 3.56 percentage points, and on CLIC Pro published numbers order 10 of 55 method pairs differently from a common computation; comparing codecs directly over a fixed quality range removes this dependence. Second, releases use different and mostly undocumented conventions for counting bits, computing PSNR, and padding images. Under consistent measurement, the GLIC method's 1.00% lead over the HPCM method on Tecnick becomes a 1.43% deficit, changing only the padding reverses the comparison of HPCM and CMIC, and most gaps narrow when MS-SSIM replaces PSNR. Third, average curves hide how much results vary from image to image, so whether a small gain is statistically significant depends on the assumed variation. An optimistic assumption calls 12.0% of comparisons between equally good codecs significant on test sets as small as Kodak, instead of 5%; a cautious one leaves 18 of 45 differences between recent codecs undecided, yet per-image results show 12 of them to be significant. Beyond auditing past results, LIC-Audit provides a versioned evaluation protocol, a public leaderboard website with a scoring tool, source-linked benchmark data, per-image measurements, and reporting guidelines, to help future LIC papers make comparable and verifiable claims of progress.",
-        "source": "arXiv",
-        "arxiv_id": "2611.23419",
-        "doi": null,
-        "comment": "31 Pages, 4 figures",
-        "journal_ref": "",
-        "categories": [
-          "eess.IV",
-          "cs.CV",
-          "stat.AP"
-        ],
-        "primary_category": "eess.IV",
-        "topics": [
-          "Learned Image Compression"
-        ],
-        "matched_queries": [
-          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\"",
-          "(ti:\"learned image compression\" OR abs:\"learned image compression\")"
-        ],
-        "relevance_score": 33,
-        "signals": [
-          "Data=KODAK, CLIC, TECNICK"
-        ],
-        "sources": [
-          "arXiv",
-          "Google Scholar"
-        ],
-        "scholar_result_id": "ONuVhiVRemkJ",
-        "scholar_cited_by": null,
-        "scholar_versions": null
-      },
-      {
-        "title": "Joint Activation and Weight Quantization for Learned Image Compression",
-        "authors": [
-          "Yile Tu",
-          "Heming Sun"
-        ],
-        "date": "2026-11-10",
-        "paper_url": "http://arxiv.org/abs/2611.13707v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.13707v1",
-        "code_url": null,
-        "abstract": "Learned image compression (LIC) models achieve competitive rate-distortion performance with increasingly large networks, making network quantization important for efficient deployment. Directly quantizing LIC models remains difficult in post-training quantization (PTQ) because compression performance is highly sensitive to quantization noise. Existing methods typically focus on optimizing either the weights or the activations, resulting in substantial rate-distortion degradation. To address this limitation, we introduce a two-stage pipeline that uses SmoothQuant to balance activation and weight ranges, followed by GPTQ to adapt the transformed weights. The proposed joint search framework optimizes the balancing transformation and adapted weights under the rate-distortion objective, accounting for the coupling between the two stages. Experiments across multiple LIC architectures and activation quantization configurations show that the joint search strategy consistently reduces rate-distortion degradation after quantization.",
-        "source": "arXiv",
-        "arxiv_id": "2611.13707",
-        "doi": null,
-        "comment": "Accepted at IEEE VCIP 2026. 5 pages, 3 figures",
-        "journal_ref": "",
-        "categories": [
-          "eess.IV",
-          "cs.MM"
-        ],
-        "primary_category": "eess.IV",
-        "topics": [
-          "Learned Image Compression"
-        ],
-        "matched_queries": [
-          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\"",
-          "(ti:\"learned image compression\" OR abs:\"learned image compression\")"
-        ],
-        "relevance_score": 31,
-        "signals": [],
-        "sources": [
-          "arXiv",
-          "Google Scholar"
-        ],
-        "scholar_result_id": "ykqkpgRQkv0J",
-        "scholar_cited_by": null,
-        "scholar_versions": null
-      },
-      {
-        "title": "Noise-Regularized Training for Learned Image Compression",
-        "authors": [
-          "Renjie Zou",
-          "Zhiwei Huang",
-          "Dong Jiang"
-        ],
-        "date": "2026-11-06",
-        "paper_url": "http://arxiv.org/abs/2611.10073v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.10073v1",
-        "code_url": "https://github.com/Googolxx/NoiseRegu-LIC",
-        "abstract": "Learned image compression (LIC) is trained almost exclusively on clean images: the only stochastic perturbation in the loop is an additive uniform proxy injected in the latent domain to keep the entropy model differentiable. Outside compression, by contrast, a long line of work---from Tikhonov regularization and contractive autoencoders through denoising score matching and modern diffusion models---has established that Gaussian noise at the input of a network with a clean target acts as a structured probe of the data manifold rather than as data augmentation. Building on this view, we introduce noise-regularized training for LIC: at every training step we add Gaussian noise to the encoder input while keeping the distortion target, the latent uniform proxy, the hyperprior, and the entropy coding pipeline unchanged. The recipe is architecture-agnostic and adds essentially no training or inference overhead. Across backbones and operating regimes it yields consistent BD-Rate gains: -2.60% on a reproduced ELIC and -0.85% / -1.05% / -2.38% on the Base/Medium/Large scales of a variable-rate DMCI codec, with DMCI-Large reaching -22.02% against VTM-22.0. A second-order expansion of the noisy RD loss accounts for these gains: because the noise enters upstream of the analysis transform, it converts the clean RD objective into a structured $O(σ^{2})$ regularizer comprising an information-weighted encoder-Jacobian penalty (rate side) and a Frobenius contractive penalty on the end-to-end reconstruction map (distortion side). A finite-difference Lipschitz analysis shows corresponding sensitivity reductions of ~12% for the encoder and ~8% for the end-to-end codec, while an exact-JVP test further shows preferential contraction of high-information directions. Code and trained models are available at https://github.com/Googolxx/NoiseRegu-LIC.",
-        "source": "arXiv",
-        "arxiv_id": "2611.10073",
-        "doi": null,
-        "comment": "22 pages, 4 figures. Accepted as a Spotlight paper at NeurIPS 2026",
-        "journal_ref": "",
-        "categories": [
-          "eess.IV",
-          "cs.CV"
-        ],
-        "primary_category": "eess.IV",
-        "topics": [
-          "Learned Image Compression"
-        ],
-        "matched_queries": [
-          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\"",
-          "(ti:\"learned image compression\" OR abs:\"learned image compression\")"
-        ],
-        "relevance_score": 30,
-        "signals": [
-          "Diffusion",
-          "Hyperprior",
-          "Entropy model"
-        ],
-        "sources": [
-          "arXiv",
-          "Google Scholar"
-        ],
-        "scholar_result_id": "YW0KAwI4zqYJ",
-        "scholar_cited_by": null,
-        "scholar_versions": null
-      },
-      {
-        "title": "Neural Image Compression with Internal-External Prior Fusion and Alignment",
-        "authors": [
-          "Tiancheng Si",
-          "Wenlong Xu",
-          "Dahua Gao"
-        ],
-        "date": "2026-11-05",
-        "paper_url": "http://arxiv.org/abs/2611.07644v2",
-        "pdf_url": "https://arxiv.org/pdf/2611.07644v2",
-        "code_url": "https://github.com/stcnjtech/DCVC-X-Intra",
-        "abstract": "Existing context models for learned image com- pression rely primarily on internal priors from the current image, overlooking common patterns and typical textures shared across natural images. To address this limitation, we propose an Internal-External Prior Fusion-Alignment (IE-PFA) context model built upon quadtree spatial-channel joint modeling, where a learnable dictionary shared by the encoder and decoder serves as an external prior. Specifically, an RWKV-based Spatial- Channel Prior Fusion (RSCPF) module efficiently fuses inter- nal and external priors along spatial and channel dimensions with linear complexity, while a training-only Self-Distilled Prior Alignment (SDPA) mechanism aligns them without inference overhead. Moreover, our model supports variable-rate coding over 64 quality levels within a single network and is accelerated by custom CUDA operators. Experiments on seven benchmarks demonstrate state-of-the-art rate-distortion performance, achiev- ing an average BD-Rate saving of 21.65% over VTM-22.0-Intra, with only 29.9M parameters and the fastest coding speed among advanced neural codecs (61 ms encoding and 52 ms decoding). Code is available at https://github.com/stcnjtech/DCVC-X-Intra.",
-        "source": "arXiv",
-        "arxiv_id": "2611.07644",
-        "doi": null,
-        "comment": "IEEE International Conference on Visual Communications and Image Processing 2026 (VCIP 2026)",
-        "journal_ref": "",
-        "categories": [
-          "cs.CV",
-          "cs.AI"
-        ],
-        "primary_category": "cs.CV",
-        "topics": [
-          "Learned Image Compression"
-        ],
-        "matched_queries": [
-          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\"",
-          "(ti:\"neural image compression\" OR abs:\"neural image compression\")"
-        ],
-        "relevance_score": 31,
-        "signals": [
-          "Entropy model"
-        ],
-        "sources": [
-          "arXiv",
-          "Google Scholar"
-        ],
-        "scholar_result_id": "hiOASDq9NMsJ",
-        "scholar_cited_by": null,
-        "scholar_versions": 2
-      },
-      {
-        "title": "Flux as a Codec: Zero-Shot Lossy Compression with Flux",
-        "authors": [
-          "Fuma Kimishima",
-          "Jinjia Zhou"
-        ],
-        "date": "2026-11-05",
-        "paper_url": "http://arxiv.org/abs/2611.07929v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.07929v1",
-        "code_url": null,
-        "abstract": "We propose FluxC, a zero-shot codec that uses Flux as a compression prior. Although DiffC has shown that pretrained diffusion models can serve as zero-shot codecs, we ask how the choice of coding path and reconstruction method affects rate--distortion--perception behavior. We analyze FluxC along three axes: coding cost and bit allocation, reconstruction method, and low rate distortion. At matched signal-to-noise ratio (SNR), we show that the path choice does not affect the ideal information rate, but changes how bits are allocated across time steps. For reconstruction, we compare ancestral sampling, one-step ODE reconstruction, and many-step ODE reconstruction. Our analysis shows that ODE-based reconstruction can achieve lower distortion than ancestral sampling, especially in the low rate regime. Experiments on Gaussian sources and natural images support this prediction. Moreover, FluxC performs competitively with, and in some cases outperforms, recent neural image compression methods, suggesting that Flux can serve as a principled zero-shot codec.",
-        "source": "arXiv",
-        "arxiv_id": "2611.07929",
-        "doi": null,
-        "comment": "",
-        "journal_ref": "",
-        "categories": [
-          "cs.LG",
-          "cs.CV"
-        ],
-        "primary_category": "cs.LG",
-        "topics": [
-          "Learned Image Compression"
-        ],
-        "matched_queries": [
-          "(ti:\"neural image compression\" OR abs:\"neural image compression\")"
-        ],
-        "relevance_score": 15,
-        "signals": [
-          "Diffusion"
-        ],
-        "sources": [
-          "arXiv"
-        ]
-      },
-      {
-        "title": "Benchmarking Neural Image Compression with DCT-Based Spectral Diagnostics",
-        "authors": [
-          "Nikolay I. Kalmykov",
-          "Razan Dibo",
-          "Yujun Du",
-          "Yipeng Liu",
-          "Ivan Oseledets",
-          "Anh-Huy Phan"
-        ],
-        "date": "2026-11-03",
-        "paper_url": "http://arxiv.org/abs/2611.10000v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.10000v1",
-        "code_url": "https://github.com/nkalmykovsk/dct_benchmark_nic",
-        "abstract": "Neural image compression (NIC) models are commonly evaluated with scalar rate-distortion metrics, which do not show how a codec treats individual spatial frequencies. We propose a benchmark that probes codecs with the DCT basis matrix and single-frequency test images. We measure relative off-target energy (leakage), the fraction of reconstruction energy outside the probed frequency, together with target-frequency gain. Exact decompositions and bounds relate these measurements to reconstruction error. At operating points nearest 1 bpp, the BMSHJ, MBT, and Cheng2020 models leave 80-97% of their reconstructed high-band energy outside the target bin and have target-frequency gains of 0.02-0.23, whereas TCM and FTIC attain off-target energy in the classical-codec range. Both probe types identify behavior absent from scalar metrics: released Cheng2020-Anchor models produce extreme pre-clamp outputs on isolated single-frequency inputs. Finally, decoder-only fine-tuning with natural-image and leakage losses reduces basis off-target energy by 90-99.8% across all eight evaluated architectures while keeping the bitstream fixed, at a Kodak PSNR cost of 0.09-0.59 dB.",
-        "source": "arXiv",
-        "arxiv_id": "2611.10000",
-        "doi": null,
-        "comment": "17 pages, including supplementary material. Code: https://github.com/nkalmykovsk/dct_benchmark_nic",
-        "journal_ref": "",
-        "categories": [
-          "eess.IV",
-          "cs.CV"
-        ],
-        "primary_category": "eess.IV",
-        "topics": [
-          "Learned Image Compression"
-        ],
-        "matched_queries": [
-          "(ti:\"neural image compression\" OR abs:\"neural image compression\")"
-        ],
-        "relevance_score": 36,
-        "signals": [
-          "BPP=1",
-          "Data=KODAK"
-        ],
-        "sources": [
-          "arXiv"
-        ]
-      },
-      {
         "title": "Neural Image Compression as a Privacy Surface-Membership Inference Risks in Learned Image Codecs",
         "authors": [
           "S Kadam",
@@ -325,7 +46,7 @@
         "paper_url": "https://ieeexplore.ieee.org/abstract/document/11779668/",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "35 days ago - Learned image compression (LIC) has emerged as a … This study investigates learned image compression as a … Compared with representative learned image compression …",
+        "abstract": "36 days ago - Learned image compression (LIC) has emerged as a … This study investigates learned image compression as a … Compared with representative learned image compression …",
         "source": "Google Scholar",
         "scholar_result_id": "4_a9RjkJny0J",
         "scholar_position": 18,
@@ -345,6 +66,36 @@
         ]
       },
       {
+        "title": "Joint Activation and Weight Quantization for Learned Image Compression",
+        "authors": [
+          "Y Tu",
+          "H Sun"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://arxiv.org/abs/2611.13707",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "22 days ago - Learned image compression (LIC) models achieve competitive rate-distortion performance with increasingly large networks, making network quantization important for …",
+        "source": "Google Scholar",
+        "scholar_result_id": "ykqkpgRQkv0J",
+        "scholar_position": 6,
+        "scholar_cited_by": null,
+        "scholar_versions": null,
+        "publication": "Y Tu, H Sun - arXiv preprint arXiv:2611.13707, 2026 - arxiv.org",
+        "topics": [
+          "Learned Image Compression"
+        ],
+        "matched_queries": [
+          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\""
+        ],
+        "relevance_score": 31,
+        "signals": [],
+        "sources": [
+          "Google Scholar"
+        ]
+      },
+      {
         "title": "Beyond One-Size-Fits-All: Learned Image Compression with Explicit Coding Modes",
         "authors": [
           "MS Cho",
@@ -357,7 +108,7 @@
         "paper_url": "https://ieeexplore.ieee.org/abstract/document/11777805/",
         "pdf_url": null,
         "code_url": "https://github.com/ChoChoMinSeo/ECM",
-        "abstract": "26 days ago - Learned image compression has achieved strong rate-distortion (R–D) performance, … To overcome this limitation, we introduce learned image compression with explicit …",
+        "abstract": "27 days ago - Learned image compression has achieved strong rate-distortion (R–D) performance, … To overcome this limitation, we introduce learned image compression with explicit …",
         "source": "Google Scholar",
         "scholar_result_id": "TnEOOf6uhTMJ",
         "scholar_position": 11,
@@ -389,7 +140,7 @@
         "paper_url": "https://arxiv.org/abs/2610.33616",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "39 days ago - High-frequency attenuation can reduce the rate of learned image codecs but also remove object boundaries and fine detail. We propose Semantic-Guided Adaptive Latent-…",
+        "abstract": "40 days ago - High-frequency attenuation can reduce the rate of learned image codecs but also remove object boundaries and fine detail. We propose Semantic-Guided Adaptive Latent-…",
         "source": "Google Scholar",
         "scholar_result_id": "0dbs2Yx--wwJ",
         "scholar_position": 19,
@@ -420,7 +171,7 @@
         "paper_url": "https://sol.sbc.org.br/index.php/eramiars/article/view/47420",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "23 days ago - We compare small convolutional (CNN) and Vision Transformer (ViT) autoencoders on CIFAR-10 at a matched nominal rate of 2.0 bits per pixel and similar parameter …",
+        "abstract": "24 days ago - We compare small convolutional (CNN) and Vision Transformer (ViT) autoencoders on CIFAR-10 at a matched nominal rate of 2.0 bits per pixel and similar parameter …",
         "source": "Google Scholar",
         "scholar_result_id": "Di8rMPPXTfkJ",
         "scholar_position": 9,
@@ -441,6 +192,204 @@
         "sources": [
           "Google Scholar"
         ]
+      },
+      {
+        "title": "Towards efficient learned image compression via multi-criteria one-shot channel pruning",
+        "authors": [
+          "J Yu",
+          "S Mai",
+          "P Zhang",
+          "X Huang",
+          "J Cheng",
+          "Y Jiang"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://www.sciencedirect.com/science/article/pii/S0925231226032182",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "5 days ago - Learned image compression (LIC) has recently achieved remarkable progress, but the deep and complex architectures required for state-of-the-art performance hinder …",
+        "source": "Google Scholar",
+        "scholar_result_id": "-sZRlKCTgyAJ",
+        "scholar_position": 1,
+        "scholar_cited_by": null,
+        "scholar_versions": null,
+        "publication": "J Yu, S Mai, P Zhang, X Huang, J Cheng, Y Jiang - Neurocomputing, 2026 - Elsevier",
+        "topics": [
+          "Learned Image Compression"
+        ],
+        "matched_queries": [
+          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\""
+        ],
+        "relevance_score": 26,
+        "signals": [],
+        "sources": [
+          "Google Scholar"
+        ]
+      },
+      {
+        "title": "LIC-Audit: How Comparable Are Reported Gains in Learned Image Compression?",
+        "authors": [
+          "H Fu",
+          "J Liang",
+          "R Yang",
+          "F Ding",
+          "X Dong",
+          "Z Jin"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://arxiv.org/abs/2611.23419",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "16 days ago - Learned image compression (LIC) papers often report BD-rate improvements of only a few percent. They are measured against VTM reference software whose version …",
+        "source": "Google Scholar",
+        "scholar_result_id": "ONuVhiVRemkJ",
+        "scholar_position": 4,
+        "scholar_cited_by": null,
+        "scholar_versions": null,
+        "publication": "H Fu, J Liang, R Yang, F Ding, X Dong, Z Jin… - arXiv preprint arXiv …, 2026 - arxiv.org",
+        "topics": [
+          "Learned Image Compression"
+        ],
+        "matched_queries": [
+          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\""
+        ],
+        "relevance_score": 26,
+        "signals": [],
+        "sources": [
+          "Google Scholar"
+        ]
+      },
+      {
+        "title": "Content-Adaptive Neural Rate Control for Learned Image Compression",
+        "authors": [
+          "X Luo",
+          "M Hu",
+          "S Zhu",
+          "F Chen",
+          "C Jia"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://ieeexplore.ieee.org/abstract/document/11782852/",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "24 days ago - Rate control aims to precisely control the coding bitrate while minimizing the distortion. Recently, some methods have been proposed to enable rate control for learned …",
+        "source": "Google Scholar",
+        "scholar_result_id": "hx1EBRGUEdQJ",
+        "scholar_position": 8,
+        "scholar_cited_by": null,
+        "scholar_versions": null,
+        "publication": "X Luo, M Hu, S Zhu, F Chen, C Jia… - IEEE Transactions on …, 2026 - ieeexplore.ieee.org",
+        "topics": [
+          "Learned Image Compression"
+        ],
+        "matched_queries": [
+          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\""
+        ],
+        "relevance_score": 26,
+        "signals": [],
+        "sources": [
+          "Google Scholar"
+        ]
+      },
+      {
+        "title": "Noise-Regularized Training for Learned Image Compression",
+        "authors": [
+          "R Zou",
+          "Z Huang",
+          "D Jiang"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://arxiv.org/abs/2611.10073",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "27 days ago - Learned image compression (LIC) is trained almost exclusively on clean images: the only stochastic perturbation in the loop is an additive uniform proxy injected in the …",
+        "source": "Google Scholar",
+        "scholar_result_id": "YW0KAwI4zqYJ",
+        "scholar_position": 12,
+        "scholar_cited_by": null,
+        "scholar_versions": null,
+        "publication": "R Zou, Z Huang, D Jiang - arXiv preprint arXiv:2611.10073, 2026 - arxiv.org",
+        "topics": [
+          "Learned Image Compression"
+        ],
+        "matched_queries": [
+          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\""
+        ],
+        "relevance_score": 26,
+        "signals": [],
+        "sources": [
+          "Google Scholar"
+        ]
+      },
+      {
+        "title": "Neural Image Compression with Internal-External Prior Fusion and Alignment",
+        "authors": [
+          "T Si",
+          "W Xu",
+          "D Gao"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://arxiv.org/abs/2611.07644",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "27 days ago - Existing context models for learned image com- pression rely primarily on internal priors from the current image, overlooking common patterns and typical textures shared …",
+        "source": "Google Scholar",
+        "scholar_result_id": "hiOASDq9NMsJ",
+        "scholar_position": 13,
+        "scholar_cited_by": null,
+        "scholar_versions": 2,
+        "publication": "T Si, W Xu, D Gao - arXiv preprint arXiv:2611.07644, 2026 - arxiv.org",
+        "topics": [
+          "Learned Image Compression"
+        ],
+        "matched_queries": [
+          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\""
+        ],
+        "relevance_score": 26,
+        "signals": [
+          "Entropy model"
+        ],
+        "sources": [
+          "Google Scholar"
+        ]
+      },
+      {
+        "title": "Learned remote sensing image compression based on dual-tree complex wavelet convolution and frequency dictionary entropy module",
+        "authors": [
+          "XY Zuo",
+          "S Zheng",
+          "YD Wang",
+          "L Dang",
+          "Y Xie"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://www.sciencedirect.com/science/article/pii/S0923596526003048",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "8 days ago - … Learned image compression methods have been widely … a RS learned image compression method RSWeLIC, … of the SOTA learned image compression methods in terms …",
+        "source": "Google Scholar",
+        "scholar_result_id": "7OI3OSsVY3kJ",
+        "scholar_position": 2,
+        "scholar_cited_by": null,
+        "scholar_versions": null,
+        "publication": "XY Zuo, S Zheng, YD Wang, L Dang, Y Xie… - Signal Processing …, 2026 - Elsevier",
+        "topics": [
+          "Learned Image Compression"
+        ],
+        "matched_queries": [
+          "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\""
+        ],
+        "relevance_score": 18,
+        "signals": [],
+        "sources": [
+          "Google Scholar"
+        ]
       }
     ],
     "Generative Image Compression": [
@@ -451,12 +400,12 @@
           "Y Liu",
           "N Ling"
         ],
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "year": null,
         "paper_url": "https://www.researchgate.net/profile/Yifei-Pei-7/publication/415323795_Adaptive_Fused_Prior_Transfer_for_Controllable_Generative_Image_Compression_Supplementary_Materialspdf/data/6ac600cb5770bb0daeda77f2/Adaptive-Fused-Prior-Transfer-for-Controllable-Generative-Image-Compression-Supplementary-Materials.pdf",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "55 days ago - … In the very-low-bitrate generative image compression regime, relying on a single metric is insufficient to characterize codec performance due to the fundamental rate-…",
+        "abstract": "56 days ago - … In the very-low-bitrate generative image compression regime, relying on a single metric is insufficient to characterize codec performance due to the fundamental rate-…",
         "source": "Google Scholar",
         "scholar_result_id": "RI7wq_NgbgcJ",
         "scholar_position": 10,
@@ -478,90 +427,6 @@
         ]
       },
       {
-        "title": "Preserve to Compress: Beyond Low-Dimensional Latents in One-Step Diffusion Codec",
-        "authors": [
-          "Chuqin Zhou",
-          "Xiaoyue Ling",
-          "Yuhang Wei",
-          "Yunuo Chen",
-          "Guo Lu"
-        ],
-        "date": "2026-11-23",
-        "paper_url": "http://arxiv.org/abs/2611.30154v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.30154v1",
-        "code_url": null,
-        "abstract": "Pretrained latent diffusion models bring powerful generative priors to ultra-low-bitrate image compression, but their latent spaces reflect a reconstruction--generation tradeoff. Low-dimensional latents reduce modeling cost but can discard image details, while higher-dimensional latents improve reconstruction yet make diffusion optimization harder under a fixed computational budget. Generative codecs that adopt these pretrained spaces also inherit this compromise, even though compression requires fidelity to a specific source image. In particular, low-dimensional latent interfaces can discard source details before coding and restrict how much decoded information reaches the image decoder. We propose Preserving Information for Compression and Synthesis (PICS), a one-step generative image compression framework that adapts these interfaces to preserve source information. Our Information-Preserving Adaptors (IPAs) expose richer features for coding and retain decoded information throughout reconstruction, while deferred decoder adaptation stabilizes training and helps the image decoder exploit the expanded representations. Experiments on Kodak, DIV2K, and CLIC 2020 show average BD-rate savings of 52.64% and 39.61% over StableCodec at matched LPIPS and DISTS, respectively.",
-        "source": "arXiv",
-        "arxiv_id": "2611.30154",
-        "doi": null,
-        "comment": "",
-        "journal_ref": "",
-        "categories": [
-          "cs.CV"
-        ],
-        "primary_category": "cs.CV",
-        "topics": [
-          "Generative Image Compression"
-        ],
-        "matched_queries": [
-          "\"generative image compression\" OR \"diffusion image compression\" OR \"generative image coding\" OR \"generative compression\" image",
-          "(ti:\"generative image compression\" OR abs:\"generative image compression\")"
-        ],
-        "relevance_score": 17,
-        "signals": [
-          "Diffusion",
-          "Generative",
-          "Data=KODAK, CLIC, DIV2K"
-        ],
-        "sources": [
-          "arXiv",
-          "Google Scholar"
-        ],
-        "scholar_result_id": "vrTiKHv0jLAJ",
-        "scholar_cited_by": null,
-        "scholar_versions": null
-      },
-      {
-        "title": "Zero-shot diffusion image compression with sectioned codebooks and one channel code",
-        "authors": [
-          "Dinanath Padhya"
-        ],
-        "date": "2026-11-14",
-        "paper_url": "http://arxiv.org/abs/2611.19192v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.19192v1",
-        "code_url": null,
-        "abstract": "Zero-shot diffusion codecs such as Turbo-DDCM compress images without any training. In each coded step, the encoder selects noise vectors from one codebook and transmits a single index for the selected set. We propose sectioned codebooks. A coded step is divided into sections, and each section has its own large codebook and transmits its best vector as a short field of bits. A model based on order statistics quantifies how well the bits of a step are used and predicts the gain of sectioned codebooks from measurements of Turbo-DDCM alone. Fast Walsh-Hadamard transforms make sections of $2^{20}$ vectors practical. At equal bits, sectioned codebooks improve the PSNR of Turbo-DDCM by 0.18 to 0.51 dB on three datasets, improve LPIPS and DISTS, and save 16 to 21% of the bits at equal PSNR. Codecs that are robust to channel errors by design are usually compared only with unprotected codecs. We compare them, at equal total bits, with a codec protected by one channel code. With one BCH code, the sectioned codec outperforms all reported results of Robust Turbo-DDCM and BitFlat on two datasets, by up to 7.74 dB at the highest bit error rate. At the lowest bit error rate its margin over BitFlat is only 0.08 to 0.16 dB. When the code fails, the receiver can still decode the fields as received. Additional experiments cover burst errors and packet loss, and all observed gains of robust codecs stay within a limit derived from the channel capacity.",
-        "source": "arXiv",
-        "arxiv_id": "2611.19192",
-        "doi": null,
-        "comment": "14 pages, 6 figures, 7 tables",
-        "journal_ref": "",
-        "categories": [
-          "eess.IV",
-          "cs.IT",
-          "eess.SP"
-        ],
-        "primary_category": "eess.IV",
-        "topics": [
-          "Generative Image Compression"
-        ],
-        "matched_queries": [
-          "\"generative image compression\" OR \"diffusion image compression\" OR \"generative image coding\" OR \"generative compression\" image",
-          "(ti:\"diffusion image compression\" OR abs:\"diffusion image compression\")"
-        ],
-        "relevance_score": 25,
-        "signals": [
-          "Diffusion"
-        ],
-        "sources": [
-          "arXiv",
-          "Google Scholar"
-        ],
-        "scholar_result_id": "KeGSMCM5JJ4J",
-        "scholar_cited_by": null,
-        "scholar_versions": null
-      },
-      {
         "title": "BitFlat: Error-Localized Bitstream Design for Robust Diffusion Image Compression",
         "authors": [
           "X Deng",
@@ -576,7 +441,7 @@
         "paper_url": "https://arxiv.org/abs/2610.25682",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "43 days ago - … with conventional image codecs, learned generative compression, and diffusion-… MS-ILLM [26] represents learned generative compression. The diffusion-based methods …",
+        "abstract": "44 days ago - … with conventional image codecs, learned generative compression, and diffusion-… MS-ILLM [26] represents learned generative compression. The diffusion-based methods …",
         "source": "Google Scholar",
         "scholar_result_id": "wczEOwbgRQkJ",
         "scholar_position": 7,
@@ -599,6 +464,37 @@
         ]
       },
       {
+        "title": "Zero-shot diffusion image compression with sectioned codebooks and one channel code",
+        "authors": [
+          "D Padhya"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://arxiv.org/abs/2611.19192",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "19 days ago - Zero-shot diffusion codecs such as Turbo-DDCM compress images without any training. In each coded step, the encoder selects noise vectors from one codebook and …",
+        "source": "Google Scholar",
+        "scholar_result_id": "KeGSMCM5JJ4J",
+        "scholar_position": 3,
+        "scholar_cited_by": null,
+        "scholar_versions": null,
+        "publication": "D Padhya - arXiv preprint arXiv:2611.19192, 2026 - arxiv.org",
+        "topics": [
+          "Generative Image Compression"
+        ],
+        "matched_queries": [
+          "\"generative image compression\" OR \"diffusion image compression\" OR \"generative image coding\" OR \"generative compression\" image"
+        ],
+        "relevance_score": 23,
+        "signals": [
+          "Diffusion"
+        ],
+        "sources": [
+          "Google Scholar"
+        ]
+      },
+      {
         "title": "Rethinking Generative Image Compression at Extremely Low Bitrates",
         "authors": [
           "T Zhang",
@@ -611,7 +507,7 @@
         "paper_url": "https://arxiv.org/abs/2609.39315",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "62 days ago - … We studied generative image compression in the largely unexplored interval between … encourage future work to push the lower bitrate frontier of generative compression. …",
+        "abstract": "63 days ago - … We studied generative image compression in the largely unexplored interval between … encourage future work to push the lower bitrate frontier of generative compression. …",
         "source": "Google Scholar",
         "scholar_result_id": "YeigXm-V2kgJ",
         "scholar_position": 12,
@@ -649,7 +545,7 @@
         "paper_url": "https://arxiv.org/abs/2609.39451",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "62 days ago - … We identify two residuals inherent to autoregressive generative compression: the … as an effective design principle for ultra-low bitrate generative image compression. …",
+        "abstract": "63 days ago - … We identify two residuals inherent to autoregressive generative compression: the … as an effective design principle for ultra-low bitrate generative image compression. …",
         "source": "Google Scholar",
         "scholar_result_id": "Ei3uzVmD1igJ",
         "scholar_position": 13,
@@ -686,7 +582,7 @@
         "paper_url": "https://arxiv.org/abs/2610.29691",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "41 days ago - … Following the patch evaluation protocol used for lowrate generative image compression [20], we compute FID from local image patches. Reference and reconstructed RGB …",
+        "abstract": "42 days ago - … Following the patch evaluation protocol used for lowrate generative image compression [20], we compute FID from local image patches. Reference and reconstructed RGB …",
         "source": "Google Scholar",
         "scholar_result_id": "WBzynZiJ3rYJ",
         "scholar_position": 6,
@@ -722,7 +618,7 @@
         "paper_url": "https://arxiv.org/abs/2608.28687",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "98 days ago - … To address these challenges, we propose FLM, a frequencyaware language model for generative image compression, which extends the LLM-based compression …",
+        "abstract": "99 days ago - … To address these challenges, we propose FLM, a frequencyaware language model for generative image compression, which extends the LLM-based compression …",
         "source": "Google Scholar",
         "scholar_result_id": "J-RJKBIk5IgJ",
         "scholar_position": 14,
@@ -756,7 +652,7 @@
         "paper_url": "https://arxiv.org/abs/2606.21030",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "166 days ago - Diffusion-based image compression methods, leveraging powerful generative priors, have demonstrated remarkable perceptual quality at ultra-low bitrates. However, …",
+        "abstract": "167 days ago - Diffusion-based image compression methods, leveraging powerful generative priors, have demonstrated remarkable perceptual quality at ultra-low bitrates. However, …",
         "source": "Google Scholar",
         "scholar_result_id": "-o1xkZupmOoJ",
         "scholar_position": 19,
@@ -791,10 +687,10 @@
         "paper_url": "https://arxiv.org/abs/2611.31520",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "9 days ago - … Dual-constrained diffusion image compression for operational rate-distortionperception optimization, 2026. 2 [23] Wei Jiang, Jiayu Yang, Yongqi Zhai, Feng Gao, and …",
+        "abstract": "10 days ago - … Dual-constrained diffusion image compression for operational rate-distortionperception optimization, 2026. 2 [23] Wei Jiang, Jiayu Yang, Yongqi Zhai, Feng Gao, and …",
         "source": "Google Scholar",
         "scholar_result_id": "oYqcR5zbyxgJ",
-        "scholar_position": 2,
+        "scholar_position": 1,
         "scholar_cited_by": null,
         "scholar_versions": null,
         "publication": "R Haim, A Shocher - arXiv preprint arXiv:2611.31520, 2026 - arxiv.org",
@@ -814,6 +710,42 @@
         ]
       },
       {
+        "title": "Preserve to Compress: Beyond Low-Dimensional Latents in One-Step Diffusion Codec",
+        "authors": [
+          "C Zhou",
+          "X Ling",
+          "Y Wei",
+          "Y Chen",
+          "G Lu"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://arxiv.org/abs/2611.30154",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "10 days ago - … reaches the image decoder. We propose Preserving Information for Compression and Synthesis (PICS), a one-step generative image compression framework that adapts …",
+        "source": "Google Scholar",
+        "scholar_result_id": "vrTiKHv0jLAJ",
+        "scholar_position": 2,
+        "scholar_cited_by": null,
+        "scholar_versions": null,
+        "publication": "C Zhou, X Ling, Y Wei, Y Chen, G Lu - arXiv preprint arXiv:2611.30154, 2026 - arxiv.org",
+        "topics": [
+          "Generative Image Compression"
+        ],
+        "matched_queries": [
+          "\"generative image compression\" OR \"diffusion image compression\" OR \"generative image coding\" OR \"generative compression\" image"
+        ],
+        "relevance_score": 13,
+        "signals": [
+          "Diffusion",
+          "Generative"
+        ],
+        "sources": [
+          "Google Scholar"
+        ]
+      },
+      {
         "title": "A HYBRID VAE-HUFFMAN GENERATIVE COMPRESSION FRAMEWORK FOR IMAGE TRANSMISSION IN WIRELESS SENSOR NETWORKS",
         "authors": [
           "P Kumsawat",
@@ -824,7 +756,7 @@
         "paper_url": "https://ph04.tci-thaijo.org/index.php/SUJST/article/view/12181",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "49 days ago - … To address this challenge, this paper introduces a hybrid generative image compression framework that unites the representational power of a Variational Autoencoder (…",
+        "abstract": "50 days ago - … To address this challenge, this paper introduces a hybrid generative image compression framework that unites the representational power of a Variational Autoencoder (…",
         "source": "Google Scholar",
         "scholar_result_id": "Ds9YqCRxeb8J",
         "scholar_position": 8,
@@ -858,7 +790,7 @@
         "paper_url": "https://arxiv.org/abs/2608.03517",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "119 days ago - … Codebook-driven generative compression uses a pretrained image or video … video and DDCM-style diffusion image compression, preserving zerotraining deployment and …",
+        "abstract": "120 days ago - … Codebook-driven generative compression uses a pretrained image or video … video and DDCM-style diffusion image compression, preserving zerotraining deployment and …",
         "source": "Google Scholar",
         "scholar_result_id": "M0ZBetm2THAJ",
         "scholar_position": 16,
@@ -889,12 +821,12 @@
           "H Na",
           "P Zhao"
         ],
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "year": null,
         "paper_url": "https://openreview.net/forum?id=jb43xbjJAF",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "85 days ago - … We presented the XIAOQING system for the LoViF 2026 ultra-low bitrate image compression challenge. The final submission uses a practical entropy-coded AEIC-ME …",
+        "abstract": "86 days ago - … We presented the XIAOQING system for the LoViF 2026 ultra-low bitrate image compression challenge. The final submission uses a practical entropy-coded AEIC-ME …",
         "source": "Google Scholar",
         "scholar_result_id": "IxXO2Cy8Ra0J",
         "scholar_position": 13,
@@ -921,12 +853,12 @@
           "CY Chen",
           "R Sivakumar"
         ],
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "year": null,
         "paper_url": "https://openreview.net/forum?id=U9w7HZlK0i",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "85 days ago - … ultra-low-bitrate regime all three gaps are proportionally large: with only ∼104 bits per image… LoViF 2026 Challenge on Ultra-Low Bitrate Image Compression, which fixes …",
+        "abstract": "86 days ago - … ultra-low-bitrate regime all three gaps are proportionally large: with only ∼104 bits per image… LoViF 2026 Challenge on Ultra-Low Bitrate Image Compression, which fixes …",
         "source": "Google Scholar",
         "scholar_result_id": "ew-3e9h3bicJ",
         "scholar_position": 11,
@@ -948,97 +880,6 @@
         ]
       },
       {
-        "title": "PRISM: Perceptual Rate-Controllable Extreme Image Compression with Visual State-Space Models",
-        "authors": [
-          "Md Adnan Faisal Hossain",
-          "Fengqing Zhu"
-        ],
-        "date": "2026-11-25",
-        "paper_url": "http://arxiv.org/abs/2611.33839v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.33839v1",
-        "code_url": null,
-        "abstract": "Generative codecs built on pretrained diffusion priors achieve high perceptual quality at ultra-low bitrates (below 0.05 bpp). However, most methods still require a separate model for each bitrate, and offer no control over the amount of detail synthesized. Their rate efficiency also depends on the entropy model, where Mamba-based state-space models (SSMs) have recently improved autoregressive context modeling. However, conventional SSM scans are not aligned with the decoding order, and each decoding pass restarts from an empty state, discarding context accumulated in previous passes. We propose PRISM, an extreme image compression method that addresses these limitations. A single model provides two continuous controls: a rate knob that traverses the rate-distortion curve and a realism knob that adjusts the level of detail synthesized. Its visual state-space (VSS) context model introduces a decode-order-aligned (DOA) scan, which predicts each latent from a state that summarizes all decoded context, and cross-tap state carry, which initializes each tap with a summary of the previous one. Experiments show that PRISM outperforms both variable-rate and fixed-rate codecs, requiring on average 22% less bitrate than the strongest baseline at equal FID while also achieving higher PSNR.",
-        "source": "arXiv",
-        "arxiv_id": "2611.33839",
-        "doi": null,
-        "comment": "",
-        "journal_ref": "",
-        "categories": [
-          "eess.IV",
-          "cs.CV"
-        ],
-        "primary_category": "eess.IV",
-        "topics": [
-          "Extreme Image Compression"
-        ],
-        "matched_queries": [
-          "\"extreme image compression\" OR \"ultra low bitrate\" image compression OR \"very low bitrate\" image compression OR \"low bitrate image compression\"",
-          "(ti:\"extreme image compression\" OR abs:\"extreme image compression\")",
-          "(ti:\"low bitrate\" OR abs:\"low bitrate\") AND (ti:\"image compression\" OR abs:\"image compression\")"
-        ],
-        "relevance_score": 33,
-        "signals": [
-          "BPP=0.05",
-          "Diffusion",
-          "Entropy model",
-          "Perceptual",
-          "Low bitrate"
-        ],
-        "sources": [
-          "arXiv",
-          "Google Scholar"
-        ],
-        "scholar_cited_by": null,
-        "scholar_versions": null,
-        "scholar_result_id": "XF-uRqN6-WUJ"
-      },
-      {
-        "title": "Source-Anchored Visual Autoregression for Extreme Image Compression",
-        "authors": [
-          "Bingxin Wang",
-          "Yuan Lan",
-          "Yang Xiang",
-          "Yiqing Huang"
-        ],
-        "date": "2026-11-08",
-        "paper_url": "http://arxiv.org/abs/2611.11200v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.11200v1",
-        "code_url": null,
-        "abstract": "In the extreme-low bitrate range below $0.01$ bpp, image compression becomes a constrained generation problem: the reconstruction depends on inferring plausible missing details while staying close to the input image. Autoregressive token models provide an efficient coarse-to-fine prior for this setting, but the transmitted early-scale tokens often leave object identity and texture underdetermined, which can lead to source-inconsistent reconstructions. We introduce Source-Anchored Visual Autoregression (SAVAR), a generative codec built on Visual Autoregressive (VAR) modeling. SAVAR transmits early-scale tokens and a compact caption. The tokens provide image-specific layout information, while the caption supplies global semantics. SAVAR reconstructs a partial VQ-VAE latent from the retained scales, maps it to the start-of-sequence initialization, and uses the same latent to condition the caption embedding before adaptive layer normalization, separating two roles that are typically driven by a shared condition in VAR-style generation. On the Kodak and CLIC2020 datasets in the extreme-low range, SAVAR reduces perceptual distortion relative to matched ARPC retained-scale operating points, lowering LPIPS by about $8$--$9\\%$ and DISTS by up to $22\\%$ at a lower bpp. It reconstructs a $512 \\times 512$ image in about $218$ ms on one NVIDIA L20X GPU, retaining fast autoregressive decoding in the evaluated setting.",
-        "source": "arXiv",
-        "arxiv_id": "2611.11200",
-        "doi": null,
-        "comment": "",
-        "journal_ref": "",
-        "categories": [
-          "cs.CV"
-        ],
-        "primary_category": "cs.CV",
-        "topics": [
-          "Extreme Image Compression"
-        ],
-        "matched_queries": [
-          "\"extreme image compression\" OR \"ultra low bitrate\" image compression OR \"very low bitrate\" image compression OR \"low bitrate image compression\"",
-          "(ti:\"extreme image compression\" OR abs:\"extreme image compression\")",
-          "(ti:\"low bitrate\" OR abs:\"low bitrate\") AND (ti:\"image compression\" OR abs:\"image compression\")"
-        ],
-        "relevance_score": 28,
-        "signals": [
-          "BPP=0.01",
-          "VQ/RVQ",
-          "Entropy model",
-          "Low bitrate",
-          "Data=KODAK, CLIC"
-        ],
-        "sources": [
-          "arXiv",
-          "Google Scholar"
-        ],
-        "scholar_cited_by": null,
-        "scholar_versions": null,
-        "scholar_result_id": "sRdrgcFU44UJ"
-      },
-      {
         "title": "Recasting DiT for Extreme Image Compression with Hierarchical Visual Priors",
         "authors": [
           "Y Chen",
@@ -1053,7 +894,7 @@
         "paper_url": "https://arxiv.org/abs/2610.18607",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "50 days ago - … Ultra-low bitrate perceptual image compression with shallow encoder. In Proceedings … Autoregressive-based progressive coding for ultra-low bitrate image compression. In …",
+        "abstract": "51 days ago - … Ultra-low bitrate perceptual image compression with shallow encoder. In Proceedings … Autoregressive-based progressive coding for ultra-low bitrate image compression. In …",
         "source": "Google Scholar",
         "scholar_result_id": "dCTeoGyIOdgJ",
         "scholar_position": 7,
@@ -1077,6 +918,73 @@
         ]
       },
       {
+        "title": "PRISM: Perceptual Rate-Controllable Extreme Image Compression with Visual State-Space Models",
+        "authors": [
+          "MAF Hossain",
+          "F Zhu"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://arxiv.org/abs/2611.33839",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "7 days ago - … We propose PRISM, an extreme image compression method that addresses these lim… Generative latent coding for ultra-low bitrate image compression. Proceedings of the …",
+        "source": "Google Scholar",
+        "scholar_result_id": "XF-uRqN6-WUJ",
+        "scholar_position": 2,
+        "scholar_cited_by": null,
+        "scholar_versions": null,
+        "publication": "MAF Hossain, F Zhu - arXiv preprint arXiv:2611.33839, 2026 - arxiv.org",
+        "topics": [
+          "Extreme Image Compression"
+        ],
+        "matched_queries": [
+          "\"extreme image compression\" OR \"ultra low bitrate\" image compression OR \"very low bitrate\" image compression OR \"low bitrate image compression\""
+        ],
+        "relevance_score": 26,
+        "signals": [
+          "Low bitrate"
+        ],
+        "sources": [
+          "Google Scholar"
+        ]
+      },
+      {
+        "title": "Source-Anchored Visual Autoregression for Extreme Image Compression",
+        "authors": [
+          "B Wang",
+          "Y Lan",
+          "Y Xiang",
+          "Y Huang"
+        ],
+        "date": "2026",
+        "year": "2026",
+        "paper_url": "https://arxiv.org/abs/2611.11200",
+        "pdf_url": null,
+        "code_url": null,
+        "abstract": "25 days ago - … We propose SAVAR, an autoregressive compression framework for extreme-low bitrate image compression. As shown in Figure 1, SAVAR transmits early-scale tokens …",
+        "source": "Google Scholar",
+        "scholar_result_id": "sRdrgcFU44UJ",
+        "scholar_position": 4,
+        "scholar_cited_by": null,
+        "scholar_versions": null,
+        "publication": "B Wang, Y Lan, Y Xiang, Y Huang - arXiv preprint arXiv:2611.11200, 2026 - arxiv.org",
+        "topics": [
+          "Extreme Image Compression"
+        ],
+        "matched_queries": [
+          "\"extreme image compression\" OR \"ultra low bitrate\" image compression OR \"very low bitrate\" image compression OR \"low bitrate image compression\""
+        ],
+        "relevance_score": 26,
+        "signals": [
+          "Entropy model",
+          "Low bitrate"
+        ],
+        "sources": [
+          "Google Scholar"
+        ]
+      },
+      {
         "title": "ADSEC: One-Step Adversarial Diffusion with Single-Stage Encoder for Extreme Image Compression",
         "authors": [
           "J Xu",
@@ -1091,7 +999,7 @@
         "paper_url": "https://dl.acm.org/doi/abs/10.1145/3767308.3835394",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "26 days ago - … Learned image compression with discretized gaussian mixture likelihoods and attention modules. In Proceedings of the IEEE/CVF conference on computer vision and …",
+        "abstract": "27 days ago - … Learned image compression with discretized gaussian mixture likelihoods and attention modules. In Proceedings of the IEEE/CVF conference on computer vision and …",
         "source": "Google Scholar",
         "scholar_result_id": "ek_Wip_Bk3sJ",
         "scholar_position": 5,
@@ -1129,7 +1037,7 @@
         "paper_url": "https://arxiv.org/abs/2609.39451",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "62 days ago - … These results highlight explicit modeling and compensation of codec residuals as an effective design principle for ultra-low bitrate generative image compression. …",
+        "abstract": "63 days ago - … These results highlight explicit modeling and compensation of codec residuals as an effective design principle for ultra-low bitrate generative image compression. …",
         "source": "Google Scholar",
         "scholar_result_id": "Ei3uzVmD1igJ",
         "scholar_position": 9,
@@ -1166,7 +1074,7 @@
         "paper_url": "https://ieeexplore.ieee.org/abstract/document/11703934/",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "71 days ago - … compression efficiency (referred to as compression ratio in this paper) and reconstruction quality becomes particularly critical in ultralow bitrate … under ultra-low bitrate …",
+        "abstract": "72 days ago - … compression efficiency (referred to as compression ratio in this paper) and reconstruction quality becomes particularly critical in ultralow bitrate … under ultra-low bitrate …",
         "source": "Google Scholar",
         "scholar_result_id": "8VBavvtXJngJ",
         "scholar_position": 10,
@@ -1203,7 +1111,7 @@
         "paper_url": "https://openreview.net/forum?id=CSFBAUIvM4",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "85 days ago - … This paper presents an overview of the LoViF 2026 Challenge on Ultra-Low Bitrate Image Compression. The challenge aims to advance image compression under …",
+        "abstract": "86 days ago - … This paper presents an overview of the LoViF 2026 Challenge on Ultra-Low Bitrate Image Compression. The challenge aims to advance image compression under …",
         "source": "Google Scholar",
         "scholar_result_id": "7Knp7LbKpmgJ",
         "scholar_position": 14,
@@ -1238,7 +1146,7 @@
         "paper_url": "https://arxiv.org/abs/2606.01608",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "183 days ago - … reconstructed images … compression method that fully leverages both semantic and pixel representations, thereby enhancing reconstruction fidelity under ultra-low bitrate …",
+        "abstract": "184 days ago - … reconstructed images … compression method that fully leverages both semantic and pixel representations, thereby enhancing reconstruction fidelity under ultra-low bitrate …",
         "source": "Google Scholar",
         "scholar_result_id": "eBahoeXBH_0J",
         "scholar_position": 19,
@@ -1269,7 +1177,7 @@
         "paper_url": "https://search.proquest.com/openview/750b730ec3e9c50354281a5b4dcdc940/1?pq-origsite=gscholar&cbl=2026366&diss=y",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "4 days ago - … This chapter studies taskaware ultralow bitrate image compression through the problem of … Extreme image compression asks a decoder to recover a recognizable …",
+        "abstract": "6 days ago - … This chapter studies taskaware ultralow bitrate image compression through the problem of … Extreme image compression asks a decoder to recover a recognizable …",
         "source": "Google Scholar",
         "scholar_result_id": "QCqYYuhqGXsJ",
         "scholar_position": 1,
@@ -1300,12 +1208,12 @@
           "H Na",
           "P Zhao"
         ],
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "year": null,
         "paper_url": "https://openreview.net/forum?id=jb43xbjJAF",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "85 days ago - … We investigated residual vector quantization (RVQ) as a compact side information route. In … The early RVQ/token results did not justify replacing the stable AEIC-ME final …",
+        "abstract": "86 days ago - … We investigated residual vector quantization (RVQ) as a compact side information route. In … The early RVQ/token results did not justify replacing the stable AEIC-ME final …",
         "source": "Google Scholar",
         "scholar_result_id": "IxXO2Cy8Ra0J",
         "scholar_position": 14,
@@ -1333,12 +1241,12 @@
           "H Adnan",
           "HA Al-jashamy"
         ],
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "year": null,
         "paper_url": "https://cervantes.erdospublish.org/archive/2025/turcomat.2025.16.issue-1/TURCOMAT.2025.1.00005/Color_Image_Compression_Using_Vector_Quantization_with_Fuzzy_Logic.pdf",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "65 days ago - … Image compression is a critical method for minimizing … color image compression by incorporating vector quantization (… Vector quantization is another commonly used lossy …",
+        "abstract": "67 days ago - … Image compression is a critical method for minimizing … color image compression by incorporating vector quantization (… Vector quantization is another commonly used lossy …",
         "source": "Google Scholar",
         "scholar_result_id": "38WZdIUGlLYJ",
         "scholar_position": 9,
@@ -1373,7 +1281,7 @@
         "paper_url": "https://arxiv.org/abs/2610.29691",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "41 days ago - … Generative image compression (GIC) delivers strong perceptual quality at low bitrates… , we introduce reorganized projected residual vector quantization (P-RVQ), which …",
+        "abstract": "42 days ago - … Generative image compression (GIC) delivers strong perceptual quality at low bitrates… , we introduce reorganized projected residual vector quantization (P-RVQ), which …",
         "source": "Google Scholar",
         "scholar_result_id": "WBzynZiJ3rYJ",
         "scholar_position": 4,
@@ -1410,12 +1318,12 @@
         "paper_url": "https://arxiv.org/abs/2609.29727",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "68 days ago - … a first for FPGA learned image compression. Section II … Learned Image Compression Learned image compression … VQ-VAE [12] established a learned codebook of rep…",
+        "abstract": "69 days ago - … a first for FPGA learned image compression. Section II … Learned Image Compression Learned image compression … VQ-VAE [12] established a learned codebook of rep…",
         "source": "Google Scholar",
         "scholar_result_id": "c7Y2Zs44l4oJ",
         "scholar_position": 11,
         "scholar_cited_by": null,
-        "scholar_versions": null,
+        "scholar_versions": 2,
         "publication": "MFI Bhatti, AB Faisal, A Usman, NA Bhatti… - arXiv preprint arXiv …, 2026 - arxiv.org",
         "topics": [
           "Vector Quantization"
@@ -1446,7 +1354,7 @@
         "paper_url": "https://arxiv.org/abs/2609.03641",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "89 days ago - … Progic: Progressive and lightweight generative image compression with residual vector quantization. In Proceedings of the IEEE/CVF Conference on Computer Vision and …",
+        "abstract": "90 days ago - … Progic: Progressive and lightweight generative image compression with residual vector quantization. In Proceedings of the IEEE/CVF Conference on Computer Vision and …",
         "source": "Google Scholar",
         "scholar_result_id": "XSnPvurivSIJ",
         "scholar_position": 15,
@@ -1484,7 +1392,7 @@
         "paper_url": "https://scixplorer.org/abs/2026arXiv260903641W/abstract",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "89 days ago - … Vector-quantization based image compression has achieved strong rate--distortion … tree-structured vector quantization framework for learned image compression. Tree-VQ …",
+        "abstract": "90 days ago - … Vector-quantization based image compression has achieved strong rate--distortion … tree-structured vector quantization framework for learned image compression. Tree-VQ …",
         "source": "Google Scholar",
         "scholar_result_id": "i3oYov2IlwAJ",
         "scholar_position": 16,
@@ -1515,7 +1423,7 @@
         "paper_url": "https://iraqma.net/journal/index.php/JIKh/article/view/500",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "18 days ago - Effective medical image compression is essential for cloud-based healthcare storage systems and telemedicine. When reaching large compression ratios, traditional …",
+        "abstract": "19 days ago - Effective medical image compression is essential for cloud-based healthcare storage systems and telemedicine. When reaching large compression ratios, traditional …",
         "source": "Google Scholar",
         "scholar_result_id": "i_XXzLnkzHQJ",
         "scholar_position": 1,
@@ -1549,7 +1457,7 @@
         "paper_url": "https://arxiv.org/abs/2611.11200",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "24 days ago - … We train CAM as a standalone alignment module with the VQ-VAE and Jina-CLIP-v2 frozen. Given asrc and etext, CAM predicts calign and is supervised by the …",
+        "abstract": "25 days ago - … We train CAM as a standalone alignment module with the VQ-VAE and Jina-CLIP-v2 frozen. Given asrc and etext, CAM predicts calign and is supervised by the …",
         "source": "Google Scholar",
         "scholar_result_id": "sRdrgcFU44UJ",
         "scholar_position": 2,
@@ -1582,7 +1490,7 @@
         "paper_url": "https://ieeexplore.ieee.org/abstract/document/11755286/",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "103 days ago - … Architectural Innovation: This paper proposes a novel image compression and transmission architecture integrating high-fidelity generation with vector quantization …",
+        "abstract": "104 days ago - … Architectural Innovation: This paper proposes a novel image compression and transmission architecture integrating high-fidelity generation with vector quantization …",
         "source": "Google Scholar",
         "scholar_result_id": "2mKqneMtgtQJ",
         "scholar_position": 18,
@@ -1615,7 +1523,7 @@
         "paper_url": "https://www.researchgate.net/profile/Ahmed-Fanfakh/publication/414642549_Hybrid_Lossy_Image_Compression_Using_Bilateral_Filtering_Vector_Quantization_and_Entropy_Coding/links/6ab8c335b6ed5276291a0de3/Hybrid-Lossy-Image-Compression-Using-Bilateral-Filtering-Vector-Quantization-and-Entropy-Coding.pdf",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "123 days ago - … Efficient image compression requires an appropriate … image compression framework that combines bilateral filtering, Linde–Buzo–Gray (LBG)-based vector quantization (…",
+        "abstract": "124 days ago - … Efficient image compression requires an appropriate … image compression framework that combines bilateral filtering, Linde–Buzo–Gray (LBG)-based vector quantization (…",
         "source": "Google Scholar",
         "scholar_result_id": "_XVgu5x7woQJ",
         "scholar_position": 20,
@@ -1647,7 +1555,7 @@
         "paper_url": "https://ieeexplore.ieee.org/abstract/document/11766037/",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "67 days ago - … performing the image compression process for the past years. From the detailed literature review, some techniques such as Wavelet, JPEG/DCT, Vector Quantization (VQ), …",
+        "abstract": "68 days ago - … performing the image compression process for the past years. From the detailed literature review, some techniques such as Wavelet, JPEG/DCT, Vector Quantization (VQ), …",
         "source": "Google Scholar",
         "scholar_result_id": "RFIECPMBTFoJ",
         "scholar_position": 10,
@@ -1678,7 +1586,7 @@
         "paper_url": "https://www.tdcommons.org/cgi/viewcontent.cgi?article=12828&context=dpubs_series",
         "pdf_url": null,
         "code_url": null,
-        "abstract": "98 days ago - … of orthonormal multiresolution spaces (Vj⊂ Vj+ 1), Quadrature Mirror Filter (QMF) sub-band decomposition, and Linde-Buzo-Gray (LBG) Voronoi vector quantization. …",
+        "abstract": "99 days ago - … of orthonormal multiresolution spaces (Vj⊂ Vj+ 1), Quadrature Mirror Filter (QMF) sub-band decomposition, and Linde-Buzo-Gray (LBG) Voronoi vector quantization. …",
         "source": "Google Scholar",
         "scholar_result_id": "jlOLoLCm8vEJ",
         "scholar_position": 17,
