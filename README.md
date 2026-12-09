@@ -3,7 +3,7 @@
 > High-precision daily reading list for learned, generative, low-bitrate image compression and vector quantization.
 > Sources: arXiv + Google Scholar (via SerpApi). OpenAlex is not used.
 
-**Last updated:** 2026-12-08 19:51 JST
+**Last updated:** 2026-12-09 20:08 JST
 
 **Unique papers this run:** 44  |  **New papers:** 0
 
@@ -49,7 +49,7 @@ No previously unseen papers were detected.
 
 | Date/Year | Title | Authors | Signals | Paper | Code | GS Cites | Source |
 |---|---|---|---|---|---|---|---|
-| 2026-12-08 | Supplementary Material for Adaptive Fused Prior Transfer for Controllable Generative Image Compression | Y Pei, Y Liu, N Ling | Generative | [Paper](https://www.researchgate.net/profile/Yifei-Pei-7/publication/415323795_Adaptive_Fused_Prior_Transfer_for_Controllable_Generative_Image_Compression_Supplementary_Materialspdf/data/6ac600cb5770bb0daeda77f2/Adaptive-Fused-Prior-Transfer-for-Controllable-Generative-Image-Compression-Supplementary-Materials.pdf) | - | - | Google Scholar |
+| 2026-12-09 | Supplementary Material for Adaptive Fused Prior Transfer for Controllable Generative Image Compression | Y Pei, Y Liu, N Ling | Generative | [Paper](https://www.researchgate.net/profile/Yifei-Pei-7/publication/415323795_Adaptive_Fused_Prior_Transfer_for_Controllable_Generative_Image_Compression_Supplementary_Materialspdf/data/6ac600cb5770bb0daeda77f2/Adaptive-Fused-Prior-Transfer-for-Controllable-Generative-Image-Compression-Supplementary-Materials.pdf) | - | - | Google Scholar |
 | 2026-11-23 | Preserve to Compress: Beyond Low-Dimensional Latents in One-Step Diffusion Codec | Chuqin Zhou, Xiaoyue Ling, Yuhang Wei et al. | Diffusion, Generative, Data=KODAK, CLIC, DIV2K | [Paper](http://arxiv.org/abs/2611.30154v1) | - | - | arXiv, Google Scholar |
 | 2026-11-14 | Zero-shot diffusion image compression with sectioned codebooks and one channel code | Dinanath Padhya | Diffusion | [Paper](http://arxiv.org/abs/2611.19192v1) | - | - | arXiv, Google Scholar |
 | 2026 | BitFlat: Error-Localized Bitstream Design for Robust Diffusion Image Compression | X Deng, L Zhou, H Chen et al. | Diffusion, Generative | [Paper](https://arxiv.org/abs/2610.25682) | - | 1 | Google Scholar |
@@ -66,8 +66,8 @@ No previously unseen papers were detected.
 
 | Date/Year | Title | Authors | Signals | Paper | Code | GS Cites | Source |
 |---|---|---|---|---|---|---|---|
-| 2026-12-08 | Reproducibility-First Ultra-Low Bitrate Image Compression with an Entropy-Coded AEIC Codec | F Zhou, H Na, P Zhao | Low bitrate | [Paper](https://openreview.net/forum?id=jb43xbjJAF) | - | - | Google Scholar |
-| 2026-12-08 | Frozen Decoder, Better Bits: Per-Image Latent Rate-Distortion Optimization for Ultra-Low Bitrate Compression | CY Chen, R Sivakumar | Low bitrate | [Paper](https://openreview.net/forum?id=U9w7HZlK0i) | - | - | Google Scholar |
+| 2026-12-09 | Reproducibility-First Ultra-Low Bitrate Image Compression with an Entropy-Coded AEIC Codec | F Zhou, H Na, P Zhao | Low bitrate | [Paper](https://openreview.net/forum?id=jb43xbjJAF) | - | - | Google Scholar |
+| 2026-12-09 | Frozen Decoder, Better Bits: Per-Image Latent Rate-Distortion Optimization for Ultra-Low Bitrate Compression | CY Chen, R Sivakumar | Low bitrate | [Paper](https://openreview.net/forum?id=U9w7HZlK0i) | - | - | Google Scholar |
 | 2026-11-25 | PRISM: Perceptual Rate-Controllable Extreme Image Compression with Visual State-Space Models | Md Adnan Faisal Hossain, Fengqing Zhu | BPP=0.05, Diffusion, Entropy model, Perceptual, Low bitrate | [Paper](http://arxiv.org/abs/2611.33839v1) | - | - | arXiv, Google Scholar |
 | 2026 | Recasting DiT for Extreme Image Compression with Hierarchical Visual Priors | Y Chen, J Gao, B He et al. | Entropy model, Perceptual, Low bitrate | [Paper](https://arxiv.org/abs/2610.18607) | - | - | Google Scholar |
 | 2026 | Source-Anchored Visual Autoregression for Extreme Image Compression | B Wang, Y Lan, Y Xiang et al. | Entropy model, Low bitrate | [Paper](https://arxiv.org/abs/2611.11200) | - | - | Google Scholar |
@@ -83,8 +83,8 @@ No previously unseen papers were detected.
 
 | Date/Year | Title | Authors | Signals | Paper | Code | GS Cites | Source |
 |---|---|---|---|---|---|---|---|
-| 2026-12-08 | Reproducibility-First Ultra-Low Bitrate Image Compression with an Entropy-Coded AEIC Codec | F Zhou, H Na, P Zhao | VQ/RVQ, Low bitrate | [Paper](https://openreview.net/forum?id=jb43xbjJAF) | - | - | Google Scholar |
-| 2026-12-08 | COLOR IMAGE COMPRESSION USING VECTOR QUANTIZATION WITH FUZZY LOGIC | H Adnan, HA Al-jashamy | VQ/RVQ | [Paper](https://cervantes.erdospublish.org/archive/2025/turcomat.2025.16.issue-1/TURCOMAT.2025.1.00005/Color_Image_Compression_Using_Vector_Quantization_with_Fuzzy_Logic.pdf) | - | - | Google Scholar |
+| 2026-12-09 | Reproducibility-First Ultra-Low Bitrate Image Compression with an Entropy-Coded AEIC Codec | F Zhou, H Na, P Zhao | VQ/RVQ, Low bitrate | [Paper](https://openreview.net/forum?id=jb43xbjJAF) | - | - | Google Scholar |
+| 2026-12-09 | COLOR IMAGE COMPRESSION USING VECTOR QUANTIZATION WITH FUZZY LOGIC | H Adnan, HA Al-jashamy | VQ/RVQ | [Paper](https://cervantes.erdospublish.org/archive/2025/turcomat.2025.16.issue-1/TURCOMAT.2025.1.00005/Color_Image_Compression_Using_Vector_Quantization_with_Fuzzy_Logic.pdf) | - | - | Google Scholar |
 | 2026 | Efficient Generative Image Compression with Quantized Latents Refinement | H Cao, Y Huang, W Guo et al. | Generative, VQ/RVQ, Perceptual, Low bitrate | [Paper](https://arxiv.org/abs/2610.29691) | - | - | Google Scholar |
 | 2026 | VQ-LIC: Shared Vector-Quantized Learned Image Compression on a Resource-Constrained FPGA | MFI Bhatti, AB Faisal, A Usman et al. | VQ/RVQ | [Paper](https://arxiv.org/abs/2609.29727) | - | - | Google Scholar |
 | 2026 | Tree-VQ: Progressive Image Compression from Pretrained Vector Quantizers | M Ma, X Wang, T Xu et al. | Generative, VQ/RVQ | [Paper](https://arxiv.org/abs/2609.03641) | - | - | Google Scholar |
