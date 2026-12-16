@@ -3,9 +3,9 @@
 > High-precision daily reading list for learned, generative, low-bitrate image compression and vector quantization.
 > Sources: arXiv + Google Scholar (via SerpApi). OpenAlex is not used.
 
-**Last updated:** 2026-12-16 04:28 JST
+**Last updated:** 2026-12-16 20:42 JST
 
-**Unique papers this run:** 43  |  **New papers:** 1
+**Unique papers this run:** 43  |  **New papers:** 0
 
 ## Collection policy
 
@@ -24,11 +24,7 @@
 
 ## New papers
 
-### Learned Image Compression
-
-| Date/Year | Title | Authors | Signals | Paper | Code | GS Cites | Source |
-|---|---|---|---|---|---|---|---|
-| 2026 | **NEW** On Compressed Bitstream Collisions in Neural Image Compression | J Madden, L Dorje, X Li | - | [Paper](https://arxiv.org/abs/2612.15741) | - | - | Google Scholar |
+No previously unseen papers were detected.
 
 ## Latest papers by topic
 
