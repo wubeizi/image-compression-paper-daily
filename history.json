@@ -118,7 +118,7 @@
     "scholar_cited_by": null,
     "scholar_versions": 2,
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:f81668efef3dde0c2a262bd23f025edcfa8dbbf2": {
     "title": "PULSE: Unlocking Practical Image Compression on Single-Thread CPU",
@@ -213,7 +213,7 @@
     "scholar_cited_by": null,
     "scholar_versions": 2,
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:4b54e5bd80a310afeff5132a0239b91eed49b88d": {
     "title": "Semantic Image Compression for Rate, Distortion, and Performance Optimization: A Systematic Review with Quantitative Synthesis",
@@ -289,7 +289,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:ad15c441a9fbf8e6bea94dd1467292f10ad1d431": {
     "title": "Utilization-Aware Chiplet Dataflow Engine for End-To-End Learned Image Compression with Entropy–Transform Pipeline Fusion",
@@ -925,7 +925,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:106d4d7281a1fc5e2eb5438bb9d3c37e816b497f": {
     "title": "Frozen Decoder, Better Bits: Per-Image Latent Rate-Distortion Optimization for Ultra-Low Bitrate Compression",
@@ -959,7 +959,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:734c6a44b4a2b64ce130717bb62ea186c44a5e23": {
     "title": "ResARC: Residual-Aware AutoRegressive Coding for Ultra-Low Bitrate Image Compression",
@@ -1009,7 +1009,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "scholar_cited_by": null,
     "scholar_versions": 2,
     "scholar_result_id": "Ei3uzVmD1igJ"
@@ -1163,7 +1163,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:b0c97fc073466d4f15b51a754b7dc75faafb902f": {
     "title": "Exploiting Semantic and Pixel Representations for Ultra-Low Bitrate Image Compression",
@@ -1483,7 +1483,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:81067220468fa088b4d1eaa034f73df2bff93fe4": {
     "title": "Distributed Image Compression with Multimodal Side Information at Extremely Low Bitrates",
@@ -2060,7 +2060,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:40f8fe1300607878759998155e77a77e48db3a8f": {
     "title": "Ultra-low bitrate perceptual image compression with shallow encoder",
@@ -2330,7 +2330,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-10-15",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "scholar_cited_by": null,
     "scholar_versions": 2,
     "scholar_result_id": "dCTeoGyIOdgJ"
@@ -3102,7 +3102,7 @@
     "scholar_cited_by": 1,
     "scholar_versions": 2,
     "first_seen": "2026-10-22",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "scholar_result_id": "WBzynZiJ3rYJ"
   },
   "title:166cfec4458e9dc2a659fc4c5d6842af180802ef": {
@@ -3287,7 +3287,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-10-24",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:13955587e0d7176e5b7976e6b45856a4dae176d9": {
     "title": "SDGIC: A Semantic Disambiguation-Guided Generative Image Compression Method for Ultra-Low Bitrates",
@@ -3633,7 +3633,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-08",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:19b91fd844a0fc6177ada8ed569ea02fc26ecc53": {
     "title": "Noise-Regularized Training for Learned Image Compression",
@@ -3675,7 +3675,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "scholar_cited_by": null,
     "scholar_versions": 3,
     "scholar_result_id": "YW0KAwI4zqYJ"
@@ -3727,7 +3727,7 @@
     "scholar_cited_by": null,
     "scholar_versions": 2,
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "scholar_result_id": "sRdrgcFU44UJ"
   },
   "title:446b1e9352b15b0c84de431fb5629d4ff77f95da": {
@@ -3768,7 +3768,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:fde0145b399a927e32bf0d4fc03892cb35bc8389": {
     "title": "Joint Activation and Weight Quantization for Learned Image Compression",
@@ -3805,7 +3805,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-11",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "scholar_cited_by": null,
     "scholar_versions": 2,
     "scholar_result_id": "ykqkpgRQkv0J"
@@ -3842,7 +3842,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:0fb5103facc44889fb0196fe6221230fca95784b": {
     "title": "Zero-shot diffusion image compression with sectioned codebooks and one channel code",
@@ -3918,7 +3918,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:8397949b336540216367ae8714cdd6de1c8bd6dd": {
     "title": "LIC-Audit: How Comparable Are Reported Gains in Learned Image Compression?",
@@ -3963,9 +3963,9 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "scholar_cited_by": null,
-    "scholar_versions": null,
+    "scholar_versions": 2,
     "scholar_result_id": "ONuVhiVRemkJ"
   },
   "title:ba241b3acc26bfa7ddff2a3242bde6a5774cadec": {
@@ -4032,7 +4032,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:4e2f44e4bf68193428f976495e28bb064a8f2f09": {
     "title": "Comparative Evaluation of CNN and Vision Transformer Architectures for Low-Complexity Neural Image Compression",
@@ -4068,7 +4068,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:6c9ac8702636b227a08be4941ab098f433c63753": {
     "title": "Preserve to Compress: Beyond Low-Dimensional Latents in One-Step Diffusion Codec",
@@ -4111,7 +4111,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "scholar_cited_by": null,
     "scholar_versions": null,
     "scholar_result_id": "vrTiKHv0jLAJ"
@@ -4160,7 +4160,7 @@
     "scholar_cited_by": null,
     "scholar_versions": null,
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "scholar_result_id": "XF-uRqN6-WUJ"
   },
   "title:139f773252c3413001df30fd54d8a408ab853e24": {
@@ -4230,7 +4230,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:6fcf6ceb540c90842ca97fcbc4612bb24784addc": {
     "title": "Approaching the Bit Limit: Lossless Latent Compression with Rate-Verifiable Environments",
@@ -4268,7 +4268,7 @@
       "arXiv"
     ],
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "scholar_cited_by": null,
     "scholar_versions": null
   },
@@ -4306,7 +4306,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:ee97b0f8a9319d3aa7ee1ba1a059c42367bd3211": {
     "title": "Content-Adaptive Neural Rate Control for Learned Image Compression",
@@ -4341,7 +4341,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:8c266b935e9931108939acabb2b07a093bd239a1": {
     "title": "Learned remote sensing image compression based on dual-tree complex wavelet convolution and frequency dictionary entropy module",
@@ -4412,7 +4412,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:1e309bf5eb24df7a30bf92a6937b599a6600297e": {
     "title": "SemQAM: A Unified Generative Image Codec for Joint Semantic-Channel Coding and Modulation",
@@ -4449,7 +4449,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:beebce56bfbb153083fd176306dddb8c6ab6ea60": {
     "title": "FD-SCNet: Frequency-Decomposition-Based Lossless Image Compression With Residual Scrambling for Robust Industrial IoT Transmission",
@@ -4484,7 +4484,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:67cb917b82a9627e54ef7ecfc4ceb63888bd5848": {
     "title": "On Compressed Bitstream Collisions in Neural Image Compression",
@@ -4503,7 +4503,7 @@
     "scholar_result_id": "yNAp2gAJj2gJ",
     "scholar_position": 1,
     "scholar_cited_by": null,
-    "scholar_versions": null,
+    "scholar_versions": 2,
     "publication": "J Madden, L Dorje, X Li - arXiv preprint arXiv:2612.15741, 2026 - arxiv.org",
     "topics": [
       "Learned Image Compression"
@@ -4517,7 +4517,7 @@
       "Google Scholar"
     ],
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "title:ea43bed3f36cf48859bf3eeb6f1a92de4ca7025e": {
     "title": "FGMALIC: Frequency-Guided Adaptive Directional Scanning and Hybrid Entropy Modeling for Learned Image Compression",
@@ -4551,6 +4551,38 @@
       "Google Scholar"
     ],
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
+  },
+  "title:cc7a77ba384febee2373fbceb856193426151d88": {
+    "title": "Cross-Image Weight Priors for Overfitted Image Coding",
+    "authors": [
+      "Y Endo",
+      "J Katto"
+    ],
+    "date": "2026-12-19",
+    "year": null,
+    "paper_url": "https://ken.ieice.org/ken/paper/202611171cZg/eng/",
+    "pdf_url": null,
+    "code_url": null,
+    "abstract": "12 days ago - … We first show that dictionary-based probability models, which are effective in learned image compression, offer little benefit for latent variables optimized independently for …",
+    "source": "Google Scholar",
+    "scholar_result_id": "H3ZdTIfgli0J",
+    "scholar_position": 3,
+    "scholar_cited_by": null,
+    "scholar_versions": null,
+    "publication": "Y Endo, J Katto - IEICE Technical Report; IEICE Tech. Rep. - ken.ieice.org",
+    "topics": [
+      "Learned Image Compression"
+    ],
+    "matched_queries": [
+      "\"learned image compression\" OR \"neural image compression\" OR \"learned image coding\" OR \"end-to-end image compression\""
+    ],
+    "relevance_score": 23,
+    "signals": [],
+    "sources": [
+      "Google Scholar"
+    ],
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19"
   }
 }
